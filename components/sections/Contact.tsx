@@ -8,7 +8,7 @@ import { socialIcons } from "@/components/socialIcons";
 import { contact } from "@/data/contact";
 import { profile } from "@/data/profile";
 import { useContactForm } from "@/lib/useContactForm";
-import { AccentLine } from "@/components/Decor";
+import { AccentLine, DecorLayer, Ring } from "@/components/Decor";
 
 const focusRing =
   "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-contact-foreground";
@@ -33,8 +33,12 @@ export default function Contact() {
   return (
     <section
       id="contacto"
-      className="mx-auto max-w-6xl px-4 pb-10 pt-16 sm:px-6 md:pt-24"
+      className="relative isolate mx-auto max-w-6xl px-4 pb-10 pt-16 sm:px-6 md:pt-24"
     >
+      {/* Cierre de pÃ¡gina: un anillo asomando por detrÃ¡s de la tarjeta, fuera del formulario. */}
+      <DecorLayer>
+        <Ring className="hidden md:block md:-left-44 md:bottom-0 md:size-80" />
+      </DecorLayer>
       <div className="relative overflow-hidden rounded-[2.5rem] border border-accent-strong/60 bg-contact px-6 py-10 text-contact-foreground shadow-neu sm:px-10 sm:py-12 lg:px-14 lg:py-16">
         <div
           aria-hidden="true"
