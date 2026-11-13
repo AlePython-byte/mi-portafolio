@@ -13,7 +13,7 @@ import { personal } from "@/data/personal";
 import type { PersonalCard } from "@/data/types";
 import { useMediaQuery } from "@/lib/useMediaQuery";
 import { usePageVisible } from "@/lib/usePageVisible";
-import { AccentLine } from "@/components/Decor";
+import { AccentLine, DecorLayer, GhostNumber, Ring, SunkenDisc } from "@/components/Decor";
 
 // Misma condición que la variante CSS "fan": escritorio con ratón.
 const FAN_QUERY = "(min-width: 768px) and (hover: hover) and (pointer: fine)";
@@ -191,8 +191,13 @@ export default function Personal() {
     <section
       ref={sectionRef}
       id="mi-lado-personal"
-      className="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
+      className="relative isolate mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
     >
+      <DecorLayer>
+        <GhostNumber value="06" className="-left-1 top-6 md:-left-4 md:top-10" />
+        <Ring className="hidden md:block md:-left-64 md:top-[45%] md:size-[24rem]" />
+        <SunkenDisc className="hidden md:block md:-left-16 md:top-[30%] md:size-28" />
+      </DecorLayer>
       <p className="mb-3 flex items-center gap-3 text-sm font-medium uppercase tracking-widest text-accent">
         <AccentLine />
         {personal.label[language]}
