@@ -23,8 +23,10 @@
   --pressed-shadow: inset -4px -4px 8px var(--shadow-light), inset 4px 4px 8px var(--shadow-dark);
   --contact-bg: #9d421e;
   --contact-ink: #fff8f2;
-  /* Decoración de fondo (components/Decor.tsx). */
-  --decor-ring: rgba(37, 42, 40, 0.11);
+  /* Decoración de fondo (components/Decor.tsx). El anillo es un realce más
+     claro que la página (claro) o un surco más oscuro (oscuro): así nunca baja
+     el contraste del texto que tenga encima. */
+  --decor-ring: rgba(255, 255, 255, 0.75);
   --decor-ring-width: 1px;
   --decor-dot: rgba(37, 42, 40, 0.2);
   --decor-dot-gap: 18px;
@@ -54,7 +56,7 @@
   --pressed-shadow: inset -4px -4px 8px var(--shadow-light), inset 4px 4px 8px var(--shadow-dark);
   --contact-bg: #e27b48;
   --contact-ink: #21140f;
-  --decor-ring: rgba(239, 238, 232, 0.08);
+  --decor-ring: rgba(0, 0, 0, 0.32);
   --decor-dot: rgba(239, 238, 232, 0.14);
   --decor-corner-opacity: 0.75;
   --decor-disc-opacity: 1;
