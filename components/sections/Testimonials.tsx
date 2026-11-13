@@ -6,7 +6,7 @@ import { useId, useState } from "react";
 import { usePreferences } from "@/components/PreferencesProvider";
 import { testimonialsSection } from "@/data/testimonials";
 import type { Language, Testimonial } from "@/data/types";
-import { AccentLine } from "@/components/Decor";
+import { AccentLine, DecorLayer, GhostNumber, QuoteMark } from "@/components/Decor";
 
 // Las citas más largas se recortan y se pueden expandir.
 const LONG_QUOTE_LENGTH = 220;
@@ -109,8 +109,12 @@ export default function Testimonials() {
   return (
     <section
       id="testimonios"
-      className="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
+      className="relative isolate mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
     >
+      <DecorLayer>
+        <GhostNumber value="04" className="-left-1 top-6 md:-left-4 md:top-10" />
+        <QuoteMark className="hidden md:block md:right-2 md:top-12 md:w-48 lg:w-60" />
+      </DecorLayer>
       <p className="mb-3 flex items-center gap-3 text-sm font-medium uppercase tracking-widest text-accent">
         <AccentLine />
         {data.label[language]}
