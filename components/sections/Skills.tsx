@@ -6,7 +6,7 @@ import { usePreferences } from "@/components/PreferencesProvider";
 import { skills } from "@/data/skills";
 import { skillIcons } from "@/components/skillIcons";
 import { useMediaQuery } from "@/lib/useMediaQuery";
-import { AccentLine } from "@/components/Decor";
+import { AccentLine, DecorLayer, GhostNumber, SunkenDisc } from "@/components/Decor";
 
 // Reposo del mazo en escritorio: giro y desnivel de cada carta.
 const RESTING_ROTATE = [-6, -3, 0, 3, 6];
@@ -60,8 +60,12 @@ export default function Skills() {
   return (
     <section
       id="habilidades"
-      className="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
+      className="relative isolate mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
     >
+      <DecorLayer>
+        <GhostNumber value="07" className="-left-1 top-6 md:-left-4 md:top-10" />
+        <SunkenDisc className="hidden md:block md:-right-20 md:top-24 md:size-40" />
+      </DecorLayer>
       <p className="mb-3 flex items-center gap-3 text-sm font-medium uppercase tracking-widest text-accent">
         <AccentLine />
         {skills.label[language]}
