@@ -158,55 +158,58 @@ body:has(dialog[open]) {
 }
 
 /* ---------- Decoración de fondo (modo plano) ---------- */
-.decor {
-  pointer-events: none;
-  user-select: none;
-}
+/* En @layer components para que las utilidades (hidden, md:block…) manden. */
+@layer components {
+  .decor {
+    pointer-events: none;
+    user-select: none;
+  }
 
-.decor-ring,
-.decor-disc,
-.decor-dots,
-.decor-corner {
-  position: absolute;
-  display: block;
-}
+  .decor-ring,
+  .decor-disc,
+  .decor-dots,
+  .decor-corner {
+    position: absolute;
+    display: block;
+  }
 
-.decor-ring {
-  border: var(--decor-ring-width) solid var(--decor-ring);
-  border-radius: 9999px;
-}
+  .decor-ring {
+    border: var(--decor-ring-width) solid var(--decor-ring);
+    border-radius: 9999px;
+  }
 
-.decor-disc {
-  border-radius: 9999px;
-  background: var(--page);
-  box-shadow: var(--decor-disc-shadow);
-  opacity: var(--decor-disc-opacity);
-}
+  .decor-disc {
+    border-radius: 9999px;
+    background: var(--page);
+    box-shadow: var(--decor-disc-shadow);
+    opacity: var(--decor-disc-opacity);
+  }
 
-.decor-dots {
-  background-image: radial-gradient(var(--decor-dot) 1.2px, transparent 1.6px);
-  background-size: var(--decor-dot-gap) var(--decor-dot-gap);
-  mask-image: radial-gradient(closest-side, #000 35%, transparent);
-}
+  .decor-dots {
+    background-image: radial-gradient(var(--decor-dot) 1.2px, transparent 1.6px);
+    background-size: var(--decor-dot-gap) var(--decor-dot-gap);
+    mask-image: radial-gradient(closest-side, #000 35%, transparent);
+  }
 
-.decor-corner {
-  width: 1.75rem;
-  height: 1.75rem;
-  border: 0 solid var(--decor-corner);
-  opacity: var(--decor-corner-opacity);
-}
-.decor-corner-top-left { border-top-width: 2px; border-left-width: 2px; border-top-left-radius: 0.4rem; }
-.decor-corner-top-right { border-top-width: 2px; border-right-width: 2px; border-top-right-radius: 0.4rem; }
-.decor-corner-bottom-left { border-bottom-width: 2px; border-left-width: 2px; border-bottom-left-radius: 0.4rem; }
-.decor-corner-bottom-right { border-bottom-width: 2px; border-right-width: 2px; border-bottom-right-radius: 0.4rem; }
+  .decor-corner {
+    width: 1.75rem;
+    height: 1.75rem;
+    border: 0 solid var(--decor-corner);
+    opacity: var(--decor-corner-opacity);
+  }
+  .decor-corner-top-left { border-top-width: 2px; border-left-width: 2px; border-top-left-radius: 0.4rem; }
+  .decor-corner-top-right { border-top-width: 2px; border-right-width: 2px; border-top-right-radius: 0.4rem; }
+  .decor-corner-bottom-left { border-bottom-width: 2px; border-left-width: 2px; border-bottom-left-radius: 0.4rem; }
+  .decor-corner-bottom-right { border-bottom-width: 2px; border-right-width: 2px; border-bottom-right-radius: 0.4rem; }
 
-.decor-line {
-  display: inline-block;
-  flex: none;
-  width: 2.25rem;
-  height: 2px;
-  border-radius: 9999px;
-  background: var(--accent);
+  .decor-line {
+    display: inline-block;
+    flex: none;
+    width: 2.25rem;
+    height: 2px;
+    border-radius: 9999px;
+    background: var(--accent);
+  }
 }
 
 @keyframes decor-float {
