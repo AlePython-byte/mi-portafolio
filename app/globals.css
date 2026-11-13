@@ -35,7 +35,7 @@
   --decor-disc-shadow: inset -8px -8px 16px var(--shadow-light), inset 8px 8px 16px var(--shadow-dark);
   --decor-disc-opacity: 0.9;
   /* Números fantasma y comillas: mismo criterio que el anillo (realce/surco). */
-  --decor-ghost: rgba(255, 255, 255, 0.7);
+  --decor-ghost: rgba(255, 255, 255, 0.5);
 }
 
 :root[data-theme="dark"] {
@@ -62,7 +62,7 @@
   --decor-dot: rgba(239, 238, 232, 0.14);
   --decor-corner-opacity: 0.75;
   --decor-disc-opacity: 1;
-  --decor-ghost: rgba(0, 0, 0, 0.3);
+  --decor-ghost: rgba(0, 0, 0, 0.22);
 }
 
 @theme inline {
