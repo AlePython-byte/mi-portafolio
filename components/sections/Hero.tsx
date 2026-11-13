@@ -162,6 +162,25 @@ export default function Hero() {
             </div>
           </motion.div>
         </motion.div>
+
+        {/* Indicador decorativo y estático: no es un enlace ni recibe foco. */}
+        <div
+          aria-hidden="true"
+          className="decor absolute bottom-7 left-1/2 hidden -translate-x-1/2 items-center gap-2 text-[0.68rem] font-bold uppercase tracking-[0.16em] text-muted md:flex"
+        >
+          {ui.scrollHint[language]}
+          <svg
+            viewBox="0 0 16 16"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.6"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            className="h-3.5 w-3.5 text-accent"
+          >
+            <path d="M8 2.5v11M3.5 9 8 13.5 12.5 9" />
+          </svg>
+        </div>
       </div>
     </section>
   );

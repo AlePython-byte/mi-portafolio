@@ -165,6 +165,7 @@ export type UiLabels = {
   projectsHref: string;
   socialAriaLabel: LocalizedText;
   profileCardLabel: LocalizedText;
+  scrollHint: LocalizedText; // indicador decorativo al final del Hero
 };
 
 export type Profile = {

@@ -79,4 +79,5 @@ export const ui: UiLabels = {
   projectsHref: "#proyectos",
   socialAriaLabel: { es: "Redes sociales", en: "Social links" },
   profileCardLabel: { es: "Perfil", en: "Profile" },
+  scrollHint: { es: "Desplazar para explorar", en: "Scroll to explore" },
 };
