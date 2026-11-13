@@ -33,7 +33,7 @@ export default function About() {
       className="relative isolate mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
     >
       <DecorLayer>
-        <GhostNumber value="02" className="-left-1 top-6 md:-left-4 md:top-10" />
+        <GhostNumber value="01" className="-left-1 top-6 md:-left-4 md:top-10" />
         <Ring className="hidden md:block md:-right-56 md:top-[40%] md:size-[26rem]" />
         <SunkenDisc className="hidden md:block md:-right-14 md:bottom-20 md:size-32" />
       </DecorLayer>

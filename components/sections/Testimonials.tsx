@@ -112,7 +112,7 @@ export default function Testimonials() {
       className="relative isolate mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
     >
       <DecorLayer>
-        <GhostNumber value="04" className="-left-1 top-6 md:-left-4 md:top-10" />
+        <GhostNumber value="03" className="-left-1 top-6 md:-left-4 md:top-10" />
         <QuoteMark className="hidden md:block md:right-2 md:top-12 md:w-48 lg:w-60" />
       </DecorLayer>
       <p className="mb-3 flex items-center gap-3 text-sm font-medium uppercase tracking-widest text-accent">

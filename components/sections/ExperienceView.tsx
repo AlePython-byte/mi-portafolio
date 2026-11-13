@@ -145,7 +145,7 @@ export default function ExperienceView({ items }: Props) {
       className="relative isolate mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
     >
       <DecorLayer>
-        <GhostNumber value="05" className="-left-1 top-6 md:-left-4 md:top-10" />
+        <GhostNumber value="04" className="-left-1 top-6 md:-left-4 md:top-10" />
         <Dots className="hidden md:block md:-right-4 md:top-8 md:h-44 md:w-64" />
       </DecorLayer>
       <p className="mb-3 flex items-center gap-3 text-sm font-medium uppercase tracking-widest text-accent">

@@ -31,7 +31,7 @@ export default function ProjectsView({ images }: Props) {
       className="relative isolate mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
     >
       <DecorLayer>
-        <GhostNumber value="03" className="-left-1 top-6 md:-left-4 md:top-10" />
+        <GhostNumber value="02" className="-left-1 top-6 md:-left-4 md:top-10" />
         <Ring className="hidden md:block md:-left-72 md:top-[38%] md:size-[36rem]" />
       </DecorLayer>
       <p className="mb-3 flex items-center gap-3 text-sm font-medium uppercase tracking-widest text-accent">

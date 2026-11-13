@@ -194,7 +194,7 @@ export default function Personal() {
       className="relative isolate mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
     >
       <DecorLayer>
-        <GhostNumber value="06" className="-left-1 top-6 md:-left-4 md:top-10" />
+        <GhostNumber value="05" className="-left-1 top-6 md:-left-4 md:top-10" />
         <Ring className="hidden md:block md:-left-64 md:top-[45%] md:size-[24rem]" />
         <SunkenDisc className="hidden md:block md:-left-16 md:top-[30%] md:size-28" />
       </DecorLayer>
