@@ -34,6 +34,8 @@
   --decor-corner-opacity: 0.7;
   --decor-disc-shadow: inset -8px -8px 16px var(--shadow-light), inset 8px 8px 16px var(--shadow-dark);
   --decor-disc-opacity: 0.9;
+  /* Números fantasma y comillas: mismo criterio que el anillo (realce/surco). */
+  --decor-ghost: rgba(255, 255, 255, 0.7);
 }
 
 :root[data-theme="dark"] {
@@ -60,6 +62,7 @@
   --decor-dot: rgba(239, 238, 232, 0.14);
   --decor-corner-opacity: 0.75;
   --decor-disc-opacity: 1;
+  --decor-ghost: rgba(0, 0, 0, 0.3);
 }
 
 @theme inline {
@@ -203,6 +206,32 @@ body:has(dialog[open]) {
   .decor-corner-top-right { border-top-width: 2px; border-right-width: 2px; border-top-right-radius: 0.4rem; }
   .decor-corner-bottom-left { border-bottom-width: 2px; border-left-width: 2px; border-bottom-left-radius: 0.4rem; }
   .decor-corner-bottom-right { border-bottom-width: 2px; border-right-width: 2px; border-bottom-right-radius: 0.4rem; }
+
+  .decor-ghost {
+    position: absolute;
+    display: block;
+    font-weight: 900;
+    font-size: 5.5rem;
+    line-height: 0.8;
+    letter-spacing: -0.06em;
+    color: var(--decor-ghost);
+    font-variant-numeric: tabular-nums;
+  }
+  .decor-ghost::before {
+    content: attr(data-n);
+  }
+  @media (min-width: 768px) {
+    .decor-ghost { font-size: 9rem; }
+  }
+  @media (min-width: 1024px) {
+    .decor-ghost { font-size: 12rem; }
+  }
+
+  .decor-quote {
+    position: absolute;
+    display: block;
+    fill: var(--decor-ghost);
+  }
 
   .decor-line {
     display: inline-block;
