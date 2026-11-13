@@ -8,6 +8,7 @@ import ProjectImage from "@/components/ProjectImage";
 import { projectsSection } from "@/data/projects";
 import { fillTemplate } from "@/lib/format";
 import ProjectDetail from "./ProjectDetail";
+import { AccentLine } from "@/components/Decor";
 
 type Props = {
   // Ruta final de cada imagen (la real o el placeholder), resuelta en el servidor.
@@ -29,7 +30,8 @@ export default function ProjectsView({ images }: Props) {
       id="proyectos"
       className="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
     >
-      <p className="mb-3 text-sm font-medium uppercase tracking-widest text-accent">
+      <p className="mb-3 flex items-center gap-3 text-sm font-medium uppercase tracking-widest text-accent">
+        <AccentLine />
         {projectsSection.label[language]}
       </p>
       <div className="flex flex-wrap items-end justify-between gap-4">

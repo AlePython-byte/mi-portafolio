@@ -5,6 +5,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { usePreferences } from "@/components/PreferencesProvider";
 import { about } from "@/data/about";
 import { profile } from "@/data/profile";
+import { AccentLine } from "@/components/Decor";
 
 const baseCard = "rounded-card p-6 shadow-neu sm:p-8";
 const cardClass = `${baseCard} bg-background`;
@@ -31,7 +32,8 @@ export default function About() {
       id="acerca-de-mi"
       className="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
     >
-      <p className="mb-3 text-sm font-medium uppercase tracking-widest text-accent">
+      <p className="mb-3 flex items-center gap-3 text-sm font-medium uppercase tracking-widest text-accent">
+        <AccentLine />
         {about.label[language]}
       </p>
       <motion.div

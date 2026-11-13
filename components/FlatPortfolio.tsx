@@ -16,7 +16,13 @@ export default function FlatPortfolio() {
     <>
       <SkipLink />
       <Navbar />
-      <main id={ui.mainContentId} tabIndex={-1} className="outline-none">
+      {/* overflow-x-clip: la decoración de las secciones puede salir de su
+          contenedor hasta el borde de la ventana sin crear scroll horizontal. */}
+      <main
+        id={ui.mainContentId}
+        tabIndex={-1}
+        className="overflow-x-clip outline-none"
+      >
         <Hero />
         <About />
         <Projects />

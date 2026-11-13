@@ -6,6 +6,7 @@ import { usePreferences } from "@/components/PreferencesProvider";
 import { skills } from "@/data/skills";
 import { skillIcons } from "@/components/skillIcons";
 import { useMediaQuery } from "@/lib/useMediaQuery";
+import { AccentLine } from "@/components/Decor";
 
 // Reposo del mazo en escritorio: giro y desnivel de cada carta.
 const RESTING_ROTATE = [-6, -3, 0, 3, 6];
@@ -61,7 +62,8 @@ export default function Skills() {
       id="habilidades"
       className="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
     >
-      <p className="mb-3 text-sm font-medium uppercase tracking-widest text-accent">
+      <p className="mb-3 flex items-center gap-3 text-sm font-medium uppercase tracking-widest text-accent">
+        <AccentLine />
         {skills.label[language]}
       </p>
       <h2 className="text-4xl sm:text-5xl lg:text-7xl">{skills.headline[language]}</h2>

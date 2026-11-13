@@ -13,6 +13,7 @@ import { personal } from "@/data/personal";
 import type { PersonalCard } from "@/data/types";
 import { useMediaQuery } from "@/lib/useMediaQuery";
 import { usePageVisible } from "@/lib/usePageVisible";
+import { AccentLine } from "@/components/Decor";
 
 // Misma condición que la variante CSS "fan": escritorio con ratón.
 const FAN_QUERY = "(min-width: 768px) and (hover: hover) and (pointer: fine)";
@@ -192,7 +193,8 @@ export default function Personal() {
       id="mi-lado-personal"
       className="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
     >
-      <p className="mb-3 text-sm font-medium uppercase tracking-widest text-accent">
+      <p className="mb-3 flex items-center gap-3 text-sm font-medium uppercase tracking-widest text-accent">
+        <AccentLine />
         {personal.label[language]}
       </p>
       <h2 className="text-4xl sm:text-5xl lg:text-7xl">

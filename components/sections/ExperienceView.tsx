@@ -7,6 +7,7 @@ import { experienceSection } from "@/data/experience";
 import { projectsSection } from "@/data/projects";
 import type { Experience as ExperienceItem, Project } from "@/data/types";
 import { fillTemplate } from "@/lib/format";
+import { AccentLine } from "@/components/Decor";
 
 type Props = {
   // Elementos con la escarapela ya filtrada si su archivo no existe.
@@ -143,7 +144,8 @@ export default function ExperienceView({ items }: Props) {
       id="experiencia"
       className="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
     >
-      <p className="mb-3 text-sm font-medium uppercase tracking-widest text-accent">
+      <p className="mb-3 flex items-center gap-3 text-sm font-medium uppercase tracking-widest text-accent">
+        <AccentLine />
         {data.label[language]}
       </p>
       <motion.h2

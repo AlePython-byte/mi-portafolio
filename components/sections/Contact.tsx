@@ -8,6 +8,7 @@ import { socialIcons } from "@/components/socialIcons";
 import { contact } from "@/data/contact";
 import { profile } from "@/data/profile";
 import { useContactForm } from "@/lib/useContactForm";
+import { AccentLine } from "@/components/Decor";
 
 const focusRing =
   "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-contact-foreground";
@@ -41,7 +42,9 @@ export default function Contact() {
         />
         <div className="relative z-10 grid gap-12 lg:grid-cols-2 lg:items-start">
           <div>
-            <p className="text-xs font-extrabold uppercase tracking-[0.18em] opacity-90">
+            <p className="flex items-center gap-3 text-xs font-extrabold uppercase tracking-[0.18em] opacity-90">
+              {/* Sobre el fondo de acento, la línea toma el color del texto. */}
+              <AccentLine className="bg-current" />
               {contact.label[language]}
             </p>
             <h2 className="mt-5 max-w-[12ch] text-4xl sm:text-5xl lg:text-6xl">
