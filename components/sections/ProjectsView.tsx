@@ -8,7 +8,7 @@ import ProjectImage from "@/components/ProjectImage";
 import { projectsSection } from "@/data/projects";
 import { fillTemplate } from "@/lib/format";
 import ProjectDetail from "./ProjectDetail";
-import { AccentLine } from "@/components/Decor";
+import { AccentLine, Corner, DecorLayer, GhostNumber, Ring } from "@/components/Decor";
 
 type Props = {
   // Ruta final de cada imagen (la real o el placeholder), resuelta en el servidor.
@@ -28,8 +28,12 @@ export default function ProjectsView({ images }: Props) {
   return (
     <section
       id="proyectos"
-      className="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
+      className="relative isolate mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
     >
+      <DecorLayer>
+        <GhostNumber value="03" className="-left-1 top-6 md:-left-4 md:top-10" />
+        <Ring className="hidden md:block md:-left-72 md:top-[38%] md:size-[36rem]" />
+      </DecorLayer>
       <p className="mb-3 flex items-center gap-3 text-sm font-medium uppercase tracking-widest text-accent">
         <AccentLine />
         {projectsSection.label[language]}
@@ -61,7 +65,7 @@ export default function ProjectsView({ images }: Props) {
                 delay: shouldReduceMotion ? 0 : index * 0.07,
               }}
             >
-              <article className="flex h-full flex-col rounded-card bg-background p-4 shadow-neu sm:p-5">
+              <article className="relative flex h-full flex-col rounded-card bg-background p-4 shadow-neu sm:p-5">
                 <ProjectImage
                   src={image}
                   alt={project.imageAlt[language]}
@@ -100,6 +104,11 @@ export default function ProjectsView({ images }: Props) {
                     <ProjectDetail project={project} image={image} />
                   </div>
                 </div>
+                {/* Esquina en "L" junto a la imagen, como en la tarjeta del Hero. */}
+                <Corner
+                  position="top-right"
+                  className="right-1.5 top-1.5 sm:right-2 sm:top-2"
+                />
               </article>
             </motion.li>
           );
