@@ -23,6 +23,15 @@
   --pressed-shadow: inset -4px -4px 8px var(--shadow-light), inset 4px 4px 8px var(--shadow-dark);
   --contact-bg: #9d421e;
   --contact-ink: #fff8f2;
+  /* Decoración de fondo (components/Decor.tsx). */
+  --decor-ring: rgba(37, 42, 40, 0.11);
+  --decor-ring-width: 1px;
+  --decor-dot: rgba(37, 42, 40, 0.2);
+  --decor-dot-gap: 18px;
+  --decor-corner: var(--accent);
+  --decor-corner-opacity: 0.7;
+  --decor-disc-shadow: inset -8px -8px 16px var(--shadow-light), inset 8px 8px 16px var(--shadow-dark);
+  --decor-disc-opacity: 0.9;
 }
 
 :root[data-theme="dark"] {
@@ -45,6 +54,10 @@
   --pressed-shadow: inset -4px -4px 8px var(--shadow-light), inset 4px 4px 8px var(--shadow-dark);
   --contact-bg: #e27b48;
   --contact-ink: #21140f;
+  --decor-ring: rgba(239, 238, 232, 0.08);
+  --decor-dot: rgba(239, 238, 232, 0.14);
+  --decor-corner-opacity: 0.75;
+  --decor-disc-opacity: 1;
 }
 
 @theme inline {
@@ -141,6 +154,75 @@ body:has(dialog[open]) {
 
   :where(button, [role="button"], .press):not(:disabled, [aria-disabled="true"], .retro-root *):active {
     scale: 0.97;
+  }
+}
+
+/* ---------- Decoración de fondo (modo plano) ---------- */
+.decor {
+  pointer-events: none;
+  user-select: none;
+}
+
+.decor-ring,
+.decor-disc,
+.decor-dots,
+.decor-corner {
+  position: absolute;
+  display: block;
+}
+
+.decor-ring {
+  border: var(--decor-ring-width) solid var(--decor-ring);
+  border-radius: 9999px;
+}
+
+.decor-disc {
+  border-radius: 9999px;
+  background: var(--page);
+  box-shadow: var(--decor-disc-shadow);
+  opacity: var(--decor-disc-opacity);
+}
+
+.decor-dots {
+  background-image: radial-gradient(var(--decor-dot) 1.2px, transparent 1.6px);
+  background-size: var(--decor-dot-gap) var(--decor-dot-gap);
+  mask-image: radial-gradient(closest-side, #000 35%, transparent);
+}
+
+.decor-corner {
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 0 solid var(--decor-corner);
+  opacity: var(--decor-corner-opacity);
+}
+.decor-corner-top-left { border-top-width: 2px; border-left-width: 2px; border-top-left-radius: 0.4rem; }
+.decor-corner-top-right { border-top-width: 2px; border-right-width: 2px; border-top-right-radius: 0.4rem; }
+.decor-corner-bottom-left { border-bottom-width: 2px; border-left-width: 2px; border-bottom-left-radius: 0.4rem; }
+.decor-corner-bottom-right { border-bottom-width: 2px; border-right-width: 2px; border-bottom-right-radius: 0.4rem; }
+
+.decor-line {
+  display: inline-block;
+  flex: none;
+  width: 2.25rem;
+  height: 2px;
+  border-radius: 9999px;
+  background: var(--accent);
+}
+
+@keyframes decor-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+/* Única animación decorativa: flotación de 18 s; nada con movimiento reducido. */
+@media (prefers-reduced-motion: no-preference) {
+  .decor-float {
+    animation: decor-float 18s ease-in-out infinite;
   }
 }
 
