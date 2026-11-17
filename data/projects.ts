@@ -76,8 +76,8 @@ export const projectsSection: ProjectsData = {
       demoLabel: "Ver demo",
       details: {
         summary: {
-          es: "Roguelike 3D de terror psicológico inspirado en The Binding of Isaac. Juego como Noah, un bebé atrapado en una pesadilla donde los juguetes y los recuerdos familiares se vuelven criaturas. Su única defensa son sus lágrimas. Está en desarrollo, en la fase 1.",
-          en: "3D psychological horror roguelike inspired by The Binding of Isaac. I play as Noah, a baby trapped in a nightmare where toys and family memories turn into creatures. His only defense is his tears. It is in development, in phase 1.",
+          es: "Roguelike 3D de terror psicológico inspirado en The Binding of Isaac. Juego como Noah, un bebé atrapado en una pesadilla donde los juguetes y los recuerdos familiares se vuelven criaturas. Su única defensa son sus lágrimas.",
+          en: "3D psychological horror roguelike inspired by The Binding of Isaac. I play as Noah, a baby trapped in a nightmare where toys and family memories turn into creatures. His only defense is his tears.",
         },
         features: [
           {
@@ -272,7 +272,7 @@ export const projectsSection: ProjectsData = {
       tags: ["Kotlin", "Jetpack Compose", "Wear OS", "Python"],
       githubUrl: "https://github.com/AlePython-byte/lumina-wear",
       demoUrl: "#",
-      videoId: { es: "TY1oPoaheK4", en: "s7rMek7BTMY" },
+      videoId: { es: "J0FK85bAvc8", en: "s7rMek7BTMY" },
       demoLabel: "Ver demo",
       details: {
         summary: {
